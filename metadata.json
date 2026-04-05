@@ -1,0 +1,5 @@
+{
+  "name": "SNAKE_X",
+  "description": "A high-performance, customizable AI-powered Snake game with dynamic leaderboards and player profiles.",
+  "requestFramePermissions": []
+}
